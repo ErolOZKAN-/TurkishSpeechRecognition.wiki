@@ -1,1 +1,1 @@
-# Türkçe Konuşma Tanıma Projesi
+# Turkish Speech Recognition Project / Türkçe Konuşma Tanıma Projesi
